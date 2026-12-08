@@ -583,3 +583,10 @@ section.pv-c .ph em{font-style:normal;color:var(--lemon);display:block}
 .pv-trio .wrap{align-self:flex-end;padding-bottom:56px}
 .trio-lede{color:var(--white);font-size:20px;max-width:46ch;margin:18px auto 0;text-shadow:0 2px 14px rgba(40,12,6,.6)}
 @media (max-width:900px){.pv-trio .wrap{padding-bottom:0;align-self:center}.pv-trio{min-height:480px}}
+
+/* Option B homepage: welcome H2 above the intro copy */
+.intro .welcome{font-family:'Granby Elephant',Georgia,serif;font-weight:400;text-transform:uppercase;color:var(--ganache);font-size:clamp(24px,2.8vw,36px);line-height:1.04;letter-spacing:.01em;margin:0 auto 26px;text-align:center;text-wrap:balance}
+.intro .welcome em{font-style:normal;color:var(--orange)}
+.intro-noh .welcome+.vp{margin-top:0}
+.intro .welcome em{white-space:nowrap}
+.intro .welcome span{display:block}
